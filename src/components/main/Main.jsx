@@ -6,7 +6,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import Buttom from "./Buttom";
 
 // eslint-disable-next-line react/prop-types
-const Main = ({ title }) => {
+const Main = () => {
   const [expandedId, setExpandedId] = useState(null);
 
   return (
@@ -31,7 +31,7 @@ const Main = ({ title }) => {
                 className="card "
               >
                 <img
-                  className="object-fit-cover"
+                  className="object-fit-scale-down"
                   width={266}
                   height={200}
                   src={item.imgPath}

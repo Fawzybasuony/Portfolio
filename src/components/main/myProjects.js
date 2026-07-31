@@ -49,16 +49,16 @@ export const myProjects = [
     description:
       "  Developed an educational platform where students can purchase courses, teachers have a dashboard to manage their courses, and a super admin oversees the entire system. Used React, Tailwind CSS, Redux Toolkit, and supporting libraries to build an interactive and scalable UI.",
   },
-  {
-    id: 5,
-    imgPath: "./cyber-monday-shopping-sales.jpg",
-    projectTitle: "Shop Admin",
-    projectTag: "Next.js & Bootstrap ,and additional libraries",
-    projectLink: "https://platform-shop-easily.vercel.app/",
-    githubLink: "https://github.com/Fawzybasuony/E-commerce_next",
-    description:
-      "An admin dashboard for managing an e-commerce store, developed using Next.js. This project offers a robust backend with features like product management, order tracking, and user management. The use of Next.js ensures server-side rendering, which enhances performance and SEO. The dashboard is designed to be intuitive, allowing admins to efficiently manage store operations.",
-  },
+  // {
+  //   id: 5,
+  //   imgPath: "./cyber-monday-shopping-sales.jpg",
+  //   projectTitle: "Shop Admin",
+  //   projectTag: "Next.js & Bootstrap ,and additional libraries",
+  //   projectLink: "https://platform-shop-easily.vercel.app/",
+  //   githubLink: "https://github.com/Fawzybasuony/E-commerce_next",
+  //   description:
+  //     "An admin dashboard for managing an e-commerce store, developed using Next.js. This project offers a robust backend with features like product management, order tracking, and user management. The use of Next.js ensures server-side rendering, which enhances performance and SEO. The dashboard is designed to be intuitive, allowing admins to efficiently manage store operations.",
+  // },
   {
     id: 6,
     imgPath: "./proj_1.jpeg",
@@ -80,16 +80,16 @@ export const myProjects = [
   //   description:
   //     "A movie and TV show browsing platform built with React.js. This project allows users to search, filter, and explore a wide range of movies and TV shows. It integrates with a movie API to fetch real-time data, providing users with up-to-date information. The UI is clean and modern, offering a seamless browsing experience.",
   // },
-  {
-    id: 8,
-    imgPath: "./slide-01.jpg",
-    projectTitle: "Gym Website",
-    projectTag: "React.js & Bootstrap",
-    projectLink: "https://staar-gym.vercel.app/",
-    githubLink: "https://github.com/Fawzybasuony/GYM",
-    description:
-      "A gym membership website developed with React.js. This project allows users to explore gym services, view membership plans, and sign up online. The website features a responsive design, ensuring it works flawlessly on all devices. It also includes a contact form for inquiries and a gallery section to showcase the gym's facilities.",
-  },
+  // {
+  //   id: 8,
+  //   imgPath: "./slide-01.jpg",
+  //   projectTitle: "Gym Website",
+  //   projectTag: "React.js & Bootstrap",
+  //   projectLink: "https://staar-gym.vercel.app/",
+  //   githubLink: "https://github.com/Fawzybasuony/GYM",
+  //   description:
+  //     "A gym membership website developed with React.js. This project allows users to explore gym services, view membership plans, and sign up online. The website features a responsive design, ensuring it works flawlessly on all devices. It also includes a contact form for inquiries and a gallery section to showcase the gym's facilities.",
+  // },
   // {
   //   id: 8,
   //   imgPath: "./Rtel Academy.png",
