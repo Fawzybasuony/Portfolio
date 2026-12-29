@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://portfolio-seven-taupe-d4g8pnx5qj.vercel.app/sitemap.xml
+Sitemap: https://project-00o4o.vercel.app/sitemap.xml
