@@ -18,11 +18,11 @@ const Hero = () => {
               initial={{ transform: "scale(0)" }}
               animate={{ transform: "scale(1.1)" }}
               transition={{ damping: 6, type: "spring", stiffness: 100 }}
-              src="./photo.png"
+              src="/photo.png"
               className="avatar object-cover "
-              alt="My photo"
+              alt="Fawzy Basuony"
             />
-            <div className="icon-verified"></div>
+            <div className="icon-verified" aria-hidden="true"></div>
           </div>
           <div className="right-sectionn ">
             <Lottie
@@ -43,14 +43,15 @@ const Hero = () => {
           transition={{ duration: 2 }}
           className="title"
         >
-          Frontend Developer
+          Full Stack Developer
         </motion.h1>
 
         <p className="sub-title">
-          I’m Fawzy Basuony, a Frontend Developer with 3+ years of experience building scalable, high-performance web applications using
-          React.js and Next.js, with expertise in ERP systems, admin dashboards, e-learning platforms, and AI-integrated
-          solutions. Strong in TypeScript, Tailwind CSS, Redux Toolkit, TanStack Query, RESTful APIs, and modern frontend
-          architecture focused on performance, SEO, and responsive design.
+          I’m Fawzy Basuony, a Full Stack Developer with 5 years of experience building scalable, high-performance web
+          applications and multi-tenant SaaS platforms using React.js, Next.js, TypeScript, Node.js, NestJS, PostgreSQL
+          (Prisma &amp; RLS), and MongoDB. Experienced in ERP systems, clinic management platforms, admin dashboards,
+          e-learning apps, and AI-integrated solutions — focused on clean architecture, security, RESTful APIs, SEO, and
+          responsive UI/UX.
         </p>
 
         <div className="all-icons flexx">
@@ -59,6 +60,7 @@ const Hero = () => {
             href="https://www.facebook.com/share/15h8N4N7pR/?mibextid=wwXIfr"
             target="_blank"
             rel="noopener noreferrer"
+            aria-label="Facebook"
           >
             <FaFacebook />
           </a>
@@ -67,6 +69,7 @@ const Hero = () => {
             href="https://wa.me/201060618915"
             target="_blank"
             rel="noopener noreferrer"
+            aria-label="WhatsApp"
           >
             <SiWhatsapp />
           </a>
@@ -75,13 +78,16 @@ const Hero = () => {
             href="https://github.com/Fawzybasuony?tab=repositories"
             target="_blank"
             rel="noopener noreferrer"
+            aria-label="GitHub"
           >
             <div className="icon icon-github"></div>
           </a>
           <a
+            className="icon"
             href="https://www.linkedin.com/in/fawzy-basuony-0592b32a6/"
             target="_blank"
             rel="noopener noreferrer"
+            aria-label="LinkedIn"
           >
             <div className="icon icon-linkedin"></div>
           </a>

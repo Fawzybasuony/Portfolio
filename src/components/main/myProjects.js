@@ -1,13 +1,22 @@
 export const myProjects = [
   {
+    id: 7,
+    imgPath: "/sehvya.png",
+    projectTitle: "Sehvya — Clinic SaaS",
+    projectTag: "Next.js, NestJS, PostgreSQL, Prisma RLS, Three.js 3D",
+    projectLink: "https://sehvya.com",
+    description:
+      "A multi-tenant clinic management SaaS platform featuring strict tenant data isolation (PostgreSQL RLS), role-based access control, medical and administrative dashboards, a dedicated patient portal with appointment booking, full Arabic/English (RTL/LTR) support, and an interactive 3D anatomical viewer.",
+  },
+  {
     id: 0,
     imgPath: "/NOVAGATES.png",
     projectTitle: "Novagates",
     projectTag:
-      "Next.js, Tailwind CSS, i18n,Swiper.js , and additional libraries ",
+      "Next.js, Tailwind CSS, i18n, Swiper.js, RESTful APIs",
     projectLink: "https://staging.novagates.com/en",
     description:
-      "Designed and developed the official company website with a fully responsive UI using React and Tailwind CSS. I also built a custom admin dashboard powered by Supabase for managing users, courses, and service requests — ensuring smooth data flow and real-time updates.",
+      "Engineered a high-performance multilingual web platform using Next.js with full RTL/LTR localization (i18n), SEO optimization, Swiper.js carousels, and seamless RESTful API integration for a fast, responsive experience across all devices.",
   },
   {
     id: 1,
@@ -24,17 +33,17 @@ export const myProjects = [
     id: 2,
     imgPath: "/Fatora.png",
     projectTitle: "Fatora (ERP Platform)",
-    projectTag: "React, Tailwind CSS, and additional libraries",
+    projectTag: "React.js, Tailwind CSS, RESTful APIs",
     projectLink: "https://fatora.org",
     description:
-      " Developed frontend architecture for ERP platform Built responsive admin dashboards using React.js and Tailwind CSS.Created reusable components for scalable business operations",
+      "Developed frontend architecture for an ERP platform, built responsive admin dashboards using React.js and Tailwind CSS, and created reusable components for scalable business operations.",
   },
   {
     id: 3,
     imgPath: "/teachme.png",
     projectTitle: "Teach Me",
     projectTag:
-      " React, Tailwind CSS, Swiper.js ,Supabase, Hook Form, and additional libraries",
+      "React.js, Tailwind CSS, Swiper.js, Supabase, React Hook Form",
     projectLink: "https://teachme-gold.vercel.app/",
     description:
       "A comprehensive EdTech platform empowering educators with full content management. Teachers can create courses and organize lessons into units with complete CRUD functionality. The platform features a secure checkout for students, allows viewing free trial sessions, and delivers a seamless, interactive learning experience with high performance and full responsiveness.",
@@ -43,7 +52,7 @@ export const myProjects = [
     id: 4,
     imgPath: "/Sophomore.jpeg",
     projectTitle: "Sophomore",
-    projectTag: "React, ReduxToolkit & Tailwind,css",
+    projectTag: "React.js, Redux Toolkit, Tailwind CSS",
     projectLink:
       "https://www.linkedin.com/posts/fawzy-basuony-0592b32a6_im-thrilled-to-share-my-latest-work-at-depo-activity-7316257594161963009-nMtM?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEm6B4UBm3vvCHgvEpOmgx-7q_5X0edifT8",
     description:
@@ -61,7 +70,7 @@ export const myProjects = [
   // },
   {
     id: 6,
-    imgPath: "./proj_1.jpeg",
+    imgPath: "/proj_1.jpeg",
     projectTitle: "E-Commerce",
     projectTag: "React.js & Redux Toolkit",
     projectLink: "https://e-ommerce-react-redux.vercel.app",

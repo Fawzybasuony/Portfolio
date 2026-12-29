@@ -9,26 +9,27 @@ const Contact = () => {
   const [state, handleSubmit] = useForm("movjvbzo");
  
   return (
-    <section className="contact-us">
-      <h1 className="title">
-        <span className="icon-envelope"> </span>
+    <section id="contact" className="contact-us">
+      <h2 className="title">
+        <span className="icon-envelope" aria-hidden="true"> </span>
         Contact us
-      </h1>
+      </h2>
       <p className="sub-title">
         Contact us for more information and Get notified when I publish
         something new.
       </p>
 
-      <div style={{ justifyContent: "space-between" }} className="flex">
-        <form   onSubmit={handleSubmit} className="">
-          <div className="flex">
+      <div style={{ justifyContent: "space-between", gap: "2rem" }} className="flex contact-layout">
+        <form onSubmit={handleSubmit} className="contact-form">
+          <div className="flex form-row">
             <label htmlFor="email">Email Address:</label>
             <input
-              autoComplete="off"
+              autoComplete="email"
               required
               type="email"
               name="email"
               id="email"
+              placeholder="you@example.com"
             />
             <ValidationError
               prefix="Email"
@@ -37,9 +38,14 @@ const Contact = () => {
             />
           </div>
 
-          <div className="flex" style={{ marginTop: "24px" }}>
+          <div className="flex form-row form-row-top" style={{ marginTop: "24px" }}>
             <label htmlFor="message">Your message:</label>
-            <textarea required name="message" id="message"></textarea>
+            <textarea
+              required
+              name="message"
+              id="message"
+              placeholder="Tell me about your project..."
+            ></textarea>
             <ValidationError
               prefix="Message"
               field="message"

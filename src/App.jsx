@@ -6,35 +6,39 @@ import { useEffect, useState } from "react";
 import Skillss from "./components/Skills/Skills";
 
 function App() {
+  const [showScrollBTN, setshowScrollBTN] = useState(false);
+
   useEffect(() => {
-    window.addEventListener("scroll", () => {
-      if (window.scrollY > 300) {
-        setshowScrollBTN(true);
-      } else {
-        setshowScrollBTN(false);
-      }
-    });
+    const handleScroll = () => {
+      setshowScrollBTN(window.scrollY > 300);
+    };
+
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  const [showScrollBTN, setshowScrollBTN] = useState(false);
   return (
     <div id="up" className="container">
       <Hero />
       <div className="divider" />
-      <Skillss title={undefined} />
+      <Skillss />
       <div className="divider" />
-      <Main title={undefined} />
+      <Main />
       <div className="divider" />
       <Contact />
       <div className="divider" />
       <Footer />
 
       <a
-        style={{ opacity: showScrollBTN ? 1 : 0, transition: "1s" }}
         href="#up"
-      >
-        <button className="icon-keyboard_arrow_up scroll2Top"></button>
-      </a>
+        aria-label="Scroll to top"
+        className="icon-keyboard_arrow_up scroll2Top"
+        style={{
+          opacity: showScrollBTN ? 1 : 0,
+          pointerEvents: showScrollBTN ? "auto" : "none",
+          transition: "opacity 0.4s ease, background-color 0.2s ease",
+        }}
+      />
     </div>
   );
 }

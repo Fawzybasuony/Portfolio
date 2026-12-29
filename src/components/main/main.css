@@ -1,207 +1,173 @@
 /* ========================
  table of contents
 ===========================
-1. Left Section ==> Buttons
-2. Right Section ==> Card
-3- Responsive Design (media query)*/
+1. Section Heading
+2. Projects Grid & Card
+3. Responsive Design
+=========================== */
 
-main.flex {
-  gap: 2.64rem;
-  align-items: start;
+.projects-section {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
 }
 
-/* ===============================
-   1. Left Section ==> Buttons
-================================== */
-main section.left-section.flex {
-  /* flex-direction: column; */
-  padding: 10px 0px 15px 0px;
-}
-
-main section.left-section.flex button {
-  background-color: rgba(36, 37, 46, 1);
-  width: 11rem;
-  padding: 0.75rem 0;
-  text-align: center;
-  font-size: 1.05rem;
-  text-transform: capitalize;
-  opacity: 0.5;
-  border-radius: 5px;
-  transition: 0.3s;
-}
-
-main section.left-section.flex button:hover {
-  opacity: 1;
-}
-
-main section.left-section.flex button.active {
-  opacity: 1;
-  font-weight: bold;
-  letter-spacing: 0.6px;
-  padding: 0.8rem 0;
-  border: 1px solid var(--blue);
-}
-
-/* ===============================
-   2. Right Section ==> Card
-================================== */
-
-main section.right-section.flex {
-  /* flex-grow: 1; */
+.section-heading {
+  display: flex;
   justify-content: center;
-  flex-wrap: wrap;
-  padding-top: 5%;
-  column-gap: 16px;
-  row-gap: 2rem;
+}
+
+/* ===============================
+   2. Projects Grid & Card
+================================== */
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+  align-items: stretch;
+  width: 100%;
 }
 
 .card {
-  width: 340px; /* تحديد عرض الكارت للديسك توب عشان يرص 3 في الصف */
-  border: 1px solid rgba(93, 188, 252, 0.3);
-  border-radius: 5px;
-  transition: 0.3s;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid rgba(93, 188, 252, 0.25);
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
   background-image: linear-gradient(
-    rgba(255, 255, 255, 0.05),
-    rgba(255, 255, 255, 0.05)
+    rgba(255, 255, 255, 0.04),
+    rgba(255, 255, 255, 0.02)
   );
 }
 
 .card:hover {
-  border: 1px solid var(--blue);
-  rotate: 1deg;
-  scale: 1.01;
-  cursor: pointer;
+  border-color: var(--blue);
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
 }
 
-.card img {
+.card-media {
   width: 100%;
-  height: 220px;
-  object-fit:fill;
-  border-radius: 5px;
+  height: 195px;
+  overflow: hidden;
+  background-color: rgba(255, 255, 255, 0.03);
+}
+
+.card-img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: top center;
+  transition: transform 0.35s ease;
+}
+
+.card-img-center {
+  object-position: center;
+}
+
+.card:hover .card-img {
+  transform: scale(1.03);
 }
 
 .card .box {
-  width: 100% !important;
-  padding: 1rem 0.4rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 1.1rem 1rem 1rem;
 }
 
 .card .box .title {
   color: var(--title);
+  font-size: 1.15rem;
+  font-weight: 600;
+  line-height: 1.35;
 }
 
 .card .box .sub-title {
   color: var(--subtitle);
-  font-size: 0.8rem;
-  margin-top: 0.7rem;
-  margin-bottom: 1.1rem;
+  font-size: 0.82rem;
+  line-height: 1.5;
+  margin-top: 0.55rem;
+  margin-bottom: 1rem;
+}
+
+.description {
+  margin-bottom: 1rem;
+  font-size: 0.85rem;
+  color: var(--subtitle);
+  line-height: 1.65;
+  overflow: hidden;
 }
 
 .card .box .icons {
+  margin-top: auto;
+  padding-top: 0.85rem;
+  border-top: 1px solid rgba(63, 63, 70, 0.5);
   justify-content: space-between;
+  align-items: center;
+}
+
+.card-links {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.card-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .card .icon-github,
 .card .icon-link {
   font-size: 1.2rem;
   color: var(--subtitle);
+  transition: color 0.2s ease, transform 0.2s ease;
 }
 
 .card .icon-github:hover,
 .card .icon-link:hover {
-  font-size: 1.25rem;
-  color: var(--icon-hover);
-  cursor: pointer;
-}
-
-.card a.link {
-  font-size: 0.9rem;
   color: var(--blue);
-  margin-right: 12px;
+  transform: scale(1.1);
+}
+
+.more-btn {
+  gap: 0.35rem;
+  font-size: 0.88rem;
+  color: var(--blue);
+  font-weight: 500;
+  transition: opacity 0.2s ease;
+}
+
+.more-btn:hover {
+  opacity: 0.85;
+}
+
+.more-arrow {
+  display: inline-block;
+  font-size: 0.85rem;
+  transition: transform 0.25s ease;
+}
+
+.more-arrow.expanded {
+  transform: rotate(-90deg);
 }
 
 /* =====================================
-  3- Responsive Design (media query)
+  3. Responsive Design
 ======================================== */
 
 @media (max-width: 600px) {
-  main.flex {
-    flex-direction: column;
-    gap: 2.64rem;
-    align-items: center;
+  .projects-grid {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
   }
 
-  main section.left-section.flex {
-    flex-direction: row;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 10px;
-  }
-
-  main section.left-section.flex button {
-    width: 17rem;
-    padding: 0.8rem 0;
-    font-size: 0.9rem;
-  }
-}
-
-.description {
-  margin-top: 10px;
-  font-size: 14px;
-  color: #555;
-  line-height: 1.6;
-  overflow: hidden;
-}
-
-.title {
-  font-size: 20px;
-  font-weight: bold;
-  color: #333;
-}
-
-.sub-title {
-  font-size: 16px;
-  color: #666;
-  margin-top: 5px;
-}
-
-.link {
-  color: #0077b5;
-  text-decoration: none;
-  font-weight: bold;
-  transition: color 0.3s ease;
-}
-
-.link:hover {
-  color: #005f8b;
-}
-
-/* =====================================
-   Responsive Design - Mobile 
-======================================== */
-
-@media (max-width: 600px) {
-  main.flex {
-    flex-direction: column;
-    gap: 1.5rem;
-    align-items: center;
-    padding: 0 15px;
-  }
-
-  main section.right-section.flex {
-    width: 100%;
-    padding-top: 1rem;
-  }
-  .card {
-    width: 90% !important;  
-    max-width: 350px;     
-  }
-
-  .card img {
-    width: 100% !important;  
-    height: 230px !important;  
-  }
-
-  .card .box {
-    width: 100% !important;  
+  .card-media {
+    height: 190px;
   }
 }

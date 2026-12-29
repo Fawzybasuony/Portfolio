@@ -31,50 +31,79 @@ section.hero .icon-verified {
 
 section.hero .avatar {
   width: 110px;
+  height: 110px;
+  object-fit: cover;
   border-radius: 50%;
   border: 1px solid darkorange;
-  padding: 1px;
+  padding: 2px;
   box-shadow: 2px 2px 40px rgba(203, 200, 200, 0.586) inset;
 }
 
 section.hero h1.title {
-  font-size: 2.85rem;
-  line-height: 3.3rem;
-  margin: 24px 0;
+  font-size: clamp(2rem, 5.5vw, 2.85rem);
+  line-height: 1.15;
+  margin: 24px 0 18px;
   color: var(--title);
 }
 
 section.hero p.sub-title {
   color: var(--subtitle);
-  font-size: 0.9rem;
-  line-height: 1.65rem;
-  margin-bottom: 32px;
-  width: 85%;
+  font-size: 0.95rem;
+  line-height: 1.7rem;
+  margin-bottom: 28px;
+  width: 100%;
+  max-width: 680px;
 }
 
 section.hero .all-icons {
-  font-size: 1.3rem;
-  gap: 1.5rem;
+  font-size: 1.35rem;
+  gap: 1.4rem;
   color: var(--subtitle);
+  align-items: center;
 }
 
-section.hero .all-icons .icon:hover {
-  font-size: 1.4rem;
-  transition: 0.3s;
-  cursor: pointer;
+section.hero .all-icons a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.25s ease, color 0.25s ease;
+}
+
+section.hero .all-icons a:hover {
+  transform: scale(1.15);
   color: var(--icon-hover);
 }
 
 .flexx {
   display: flex;
-  align-items: flex-start;
- 
+  align-items: flex-end;
+  gap: 0.35rem;
 }
 
- 
+.right-sectionn {
+  width: 140px;
+  max-width: 45%;
+  flex-shrink: 0;
+}
 
 @media (min-width: 700px) {
-  .right-sectionn{
-    width: 300px;
+  .right-sectionn {
+    width: 280px;
+    max-width: none;
   }
+}
+
+@media (max-width: 500px) {
+  section.hero {
+    margin-top: 2rem;
   }
+
+  section.hero .avatar {
+    width: 88px;
+    height: 88px;
+  }
+
+  .right-sectionn {
+    width: 120px;
+  }
+}
